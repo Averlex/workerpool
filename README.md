@@ -1,5 +1,10 @@
 # workerpool
 
+[![Go version](https://img.shields.io/badge/go-1.24.2+-blue.svg)](https://golang.org)
+[![Go Reference](https://pkg.go.dev/badge/github.com/Averlex/workerpool.svg)](https://pkg.go.dev/github.com/Averlex/workerpool)
+[![Go Report Card](https://goreportcard.com/badge/github.com/Averlex/workerpool)](https://goreportcard.com/report/github.com/Averlex/workerpool)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A resilient worker pool for Go that stops execution after a configurable number of errors. Supports panic recovery and concurrent task processing.
 
 ## Features
